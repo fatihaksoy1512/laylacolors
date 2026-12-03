@@ -1,0 +1,2 @@
+{"id":"./","name":"Layla Colors","short_name":"Layla","description":"Tap and color","lang":"ar","dir":"auto","start_url":"./index.html","scope":"./","display":"standalone","orientation":"any","background_color":"#ffe3f1","theme_color":"#ff5fa2",
+"icons":[{"src":"11-icon-192.png","sizes":"192x192","type":"image/png","purpose":"any"},{"src":"12-icon-512.png","sizes":"512x512","type":"image/png","purpose":"any"},{"src":"13-icon-maskable-512.png","sizes":"512x512","type":"image/png","purpose":"maskable"}]}

@@ -1,0 +1,24 @@
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent;user-select:none}
+html,body{margin:0;height:100%;font-family:system-ui,"Segoe UI",Tahoma,sans-serif;background:linear-gradient(160deg,#ffe3f1,#e6e0ff 55%,#d9f3ff);overflow:hidden;touch-action:manipulation}
+body{display:flex;flex-direction:column;height:100dvh}
+#bar{display:flex;align-items:center;gap:8px;padding:8px 12px;padding-top:max(8px,env(safe-area-inset-top));background:#ff5fa2;color:#fff;box-shadow:0 3px 10px #0003}
+#bar h1{margin:0;font-size:22px}.sp{flex:1}
+#bar button{font-size:22px;border:0;border-radius:14px;min-width:46px;height:46px;background:#fff;color:#c2185b;font-weight:700}
+#bar button:active{transform:scale(.92)}
+#gallery{flex:1;overflow:auto;padding:14px;display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:14px;align-content:start}
+.card{background:#fff;border-radius:22px;padding:8px;box-shadow:0 5px 14px #0002;border:4px solid #fff;text-align:center;font-weight:700;color:#7b1fa2;font-size:17px}
+.card:active{transform:scale(.96)}.card svg{width:100%;height:auto;display:block;border-radius:14px}
+#paint{flex:1;display:flex;flex-direction:column;min-height:0}
+#stage{flex:1;min-height:0;padding:10px}
+#stage svg{width:100%;height:100%;filter:drop-shadow(0 6px 10px #0003)}
+svg .r{stroke:#4a3340;stroke-width:3.5;stroke-linejoin:round;fill:#fff}
+svg .l{stroke:#4a3340;stroke-width:4;stroke-linecap:round;fill:none;pointer-events:none}
+#stage .r{cursor:pointer}
+#stage .pop{animation:pop .35s}
+@keyframes pop{50%{transform:scale(1.04);filter:brightness(1.15)}}
+#pal{display:grid;grid-template-columns:repeat(auto-fit,minmax(46px,1fr));gap:8px;padding:10px 12px;padding-bottom:max(10px,env(safe-area-inset-bottom));background:#fff;border-radius:24px 24px 0 0;box-shadow:0 -4px 14px #0002;max-width:100%}
+.sw{aspect-ratio:1;border-radius:50%;border:3px solid #fff;box-shadow:0 0 0 2px #0003}
+.sw.on{box-shadow:0 0 0 4px #ff5fa2;transform:scale(1.12)}
+@media (orientation:landscape){#paint{flex-direction:row}#pal{width:200px;grid-template-columns:repeat(4,1fr);align-content:center;border-radius:24px 0 0 24px}[dir=rtl] #pal{border-radius:0 24px 24px 0}}
+#toast{position:fixed;left:50%;top:80px;transform:translateX(-50%);background:#fff;padding:10px 18px;border-radius:20px;font-weight:700;box-shadow:0 4px 14px #0004;color:#c2185b}
+[hidden]{display:none!important}
